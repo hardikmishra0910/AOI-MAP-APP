@@ -1,0 +1,49 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Burhanpur City Center",
+        "description": "Main city center area"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2289, 21.3103]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tapti River Path",
+        "description": "Path along the Tapti River"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [76.2289, 21.3103],
+          [76.2320, 21.3120],
+          [76.2350, 21.3140],
+          [76.2380, 21.3160]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Historical Area",
+        "description": "Historical monuments area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [76.2250, 21.3080],
+          [76.2280, 21.3080],
+          [76.2280, 21.3110],
+          [76.2250, 21.3110],
+          [76.2250, 21.3080]
+        ]]
+      }
+    }
+  ]
+}
